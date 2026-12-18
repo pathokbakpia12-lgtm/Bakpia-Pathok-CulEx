@@ -1,0 +1,6 @@
+{
+  "name": "Cul.Ex — Bakpia Pathok Cultural Infographic",
+  "description": "An interactive museum-grade editorial infographic exploring the history, anatomy, craft, and heritage of Yogyakarta's Bakpia Pathok for the Cul.Ex Culture Exploration exhibition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
